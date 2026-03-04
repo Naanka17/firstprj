@@ -1,0 +1,281 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(circle at 20% 30%, #ffd6e7 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, #c8e6ff 0%, transparent 50%),
+    radial-gradient(circle at 50% 80%, #e6d6ff 0%, transparent 50%),
+    radial-gradient(circle at 30% 70%, #d6ffe7 0%, transparent 50%);
+  background-color: #dbeafe;
+  animation: moveBg 20s ease-in-out infinite alternate;
+}
+
+@keyframes moveBg {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* main */
+.main {
+  position: relative;
+  overflow: hidden;
+  width: 90%;
+  max-width: 900px;
+  height: 80vh;
+
+  border-radius: 30px;
+  border: 3px solid rgba(0, 0, 0, 0.15); /* viền nhẹ lại */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(230, 240, 255, 0.8),
+    rgba(255, 230, 245, 0.8)
+  );
+  backdrop-filter: blur(15px);
+
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 1);
+  z-index: 5;
+}
+
+#inn1 {
+  pointer-events: none;
+  position: absolute;
+  right: 35px;
+  top: 37px;
+  width: 93%;
+  height: 110px;
+  justify-content: center;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 20% 30%, #ffd6e7 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, #c8e6ff 0%, transparent 50%),
+    radial-gradient(circle at 50% 80%, #e6d6ff 0%, transparent 50%),
+    radial-gradient(circle at 30% 70%, #d6ffe7 0%, transparent 50%);
+  filter: blur(20px);
+  z-index: 4;
+}
+
+#abc {
+  width: 100%;
+  height: 60px;
+
+  font-family: "Shantell Sans", cursive;
+  text-align: center;
+  font-size: 2.5rem;
+
+  background: none;
+  border: none;
+  outline: none;
+  resize: none;
+}
+
+/* blah blah */
+.yourtext {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 1);
+  z-index: 5;
+}
+
+#inn2 {
+  pointer-events: none;
+  position: absolute;
+  width: 93%;
+  right: 35px;
+  bottom: 35px;
+  height: 450px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 20% 30%, #ffd6e7 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, #c8e6ff 0%, transparent 50%),
+    radial-gradient(circle at 50% 80%, #e6d6ff 0%, transparent 50%),
+    radial-gradient(circle at 30% 70%, #d6ffe7 0%, transparent 50%);
+  filter: blur(20px);
+  z-index: 4;
+}
+
+#zxc {
+  width: 100%;
+  height: 100%;
+
+  font-size: 1.3rem;
+  font-family: "Playwrite NZ Basic", cursive;
+  line-height: 1.6;
+
+  background: none;
+  border: none;
+  outline: none;
+  resize: none;
+}
+
+.button {
+  position: absolute;
+  right: 35px;
+  top: 100px;
+}
+
+#saveBtn {
+  width: 190px;
+  height: 60px;
+  display: flex;
+  font-size: 1.5em;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  color: gray;
+  background: linear-gradient(200deg, #d2d2ff, #f9c0e2);
+  transition: all 1s;
+}
+
+#saveBtn:hover {
+  scale: 1.1;
+  box-shadow: 0px 0px 50px rgb(229, 158, 255);
+  background: linear-gradient(200deg, rgb(225, 225, 250), rgb(255, 229, 245));
+}
+
+.no-export-blur {
+  filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* intro */
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.6s ease;
+}
+
+.intro-box {
+  width: 400px;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(240, 230, 255, 0.9)
+  );
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  font-family: "Shantell Sans", cursive;
+}
+
+.intro-box h1 {
+  margin-bottom: 20px;
+}
+
+.intro-box p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+#startBtn {
+  padding: 12px 30px;
+  border-radius: 20px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  background: linear-gradient(200deg, #d2d2ff, #f9c0e2);
+  transition: 0.3s;
+}
+
+#startBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(229, 158, 255, 0.6);
+}
+
+.fade-out {
+  animation: fadeOut 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+.skull {
+  display: none;
+}
+
+/* responsive */
+@media (max-width: 500px) {
+  .main {
+    display: none;
+  }
+  .button {
+    display: none;
+  }
+  .intro-overlay {
+    display: none;
+  }
+  .skull {
+    display: block;
+    width: 80%;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.9),
+      rgba(240, 230, 255, 0.9)
+    );
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    font-family: "Shantell Sans", cursive;
+    font-size: 2em;
+  }
+
+  .skull p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+}
